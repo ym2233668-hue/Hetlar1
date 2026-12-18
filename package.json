@@ -1,0 +1,11 @@
+{
+  "name": "telegram-store-bot",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "pg": "^8.13.1"
+  }
+}
